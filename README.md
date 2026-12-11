@@ -1,5 +1,8 @@
 # soltag
 
+> [!WARNING]
+> This library is not compatible with TypeScript 7. A compatible alternative now ships with [morpho-org/viem-dlc](https://github.com/morpho-org/viem-dlc).
+
 Inline Solidity in TypeScript. Write Solidity inside a tagged template literal, get a data object with typed `abi`, `bytecode()`, `deployedBytecode`, and a `with(...args)` descriptor ready to spread into viem's deployless-via-factory reads.
 
 ```ts
